@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yemek Tarifi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Lezzetli Yemek Tarifleri</h1>
+    </header>
+
+    <section class="recipe-card">
+        <img src="https://via.placeholder.com/800x400" alt="Yemek Fotoğrafı" class="">
+
+        <h2 class="recipe-title">Tavuklu Makarna</h2>
+
+        <div class="section">
+            <h3>Malzemeler</h3>
+            <ul id="malzemeler">
+                <li>Makarna</li>
+                <li>Tavuk Göğsü</li>
+                <li>Krema</li>
+                <li>Tuz, Karabiber</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3>Hazırlanışı</h3>
+            <p id="hazirlanis">
+                Makarnayı haşlayın. Tavukları doğrayıp tavada pişirin. Kremayı ekleyin ve makarna ile karıştırın.
+            </p>
+        </div>
+
+        <button id="likeButton">Tarifi Beğen ❤️</button>
+        <p id="likeText"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
